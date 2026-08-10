@@ -26,7 +26,7 @@ module "hello_web" {
   # Also globally unique — separate from the state bucket above, and
   # separate in PURPOSE: this one holds deployed website content, not
   # Terraform's own bookkeeping.
-  app_bucket_name = "hello-web-app-zhihong"
+  app_bucket_name = "hello-web-app-chengxian"
 }
 
 output "site_url" {

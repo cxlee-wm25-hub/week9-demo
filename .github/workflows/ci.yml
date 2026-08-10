@@ -1,4 +1,3 @@
-ci.yml
 name: CI
 
 # Runs on every Pull Request. Validates the .NET app AND the Terraform
