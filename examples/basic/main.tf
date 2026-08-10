@@ -10,7 +10,7 @@ terraform {
   # every run). The bucket must already exist (create it once by hand):
   #   aws s3 mb s3://hello-web-state-<your-unique-suffix> --region us-east-1
   backend "s3" {
-    bucket = "hello-web-state-zhihong"
+    bucket = "hello-web-state-chengxian"
     key    = "hello-web/terraform.tfstate"
     region = "us-east-1"
   }
